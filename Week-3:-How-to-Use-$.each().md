@@ -10,8 +10,8 @@ Its important to realize that `$.each()` and `.each()` are significantly differe
 
 Let's look at the following example.  We have created a variable called `sum` with a value of zero and an array, `myArray` containing the numbers 2, 3, 4, 5 and 6.
 
-var sum = 0;
-var myArray = [ 2, 3, 4, 5, 6 ];
+`var sum = 0;`       
+`var myArray = [ 2, 3, 4, 5, 6 ];`
 
 To calculate the sum of the numbers in `myArray` using `$.each()` one uses the following syntax:
 
@@ -21,10 +21,13 @@ We still need to pass in `myArray` and define the function to have a running sol
 
 `$.each( myArray, function( index, value ) { sum = sum + value; } );`
 
-In plain English the code above reads: The jQuery each iterator takes myArray and for each item in MyArray performs the function `sum += value` with myArray's `index` and corresponding myArray's `value`. Notice there is no for-loop-like counter set up. Also, the index and corresponding value of the `myArray` are available without using syntax like `myArray[index]`. Depending on how much JavaScript code is in between the left `{` and right `}` curly braces, the following alternative format for `$.each()` may be easier to read:
+In plain English the code above reads: The jQuery each iterator takes myArray and for each item in MyArray performs the function `sum += value` with myArray's `index` and corresponding myArray's `value`. Notice there is no error prone for-loop-like counter set up. Also, the index and corresponding value of `myArray` are available without using syntax like `myArray[index]`. Depending on how much JavaScript code is in between the left `{` and right `}` curly braces, the following alternative format for `$.each()` may be easier to read:
 
 `$.each( myArray, function( index, value ) {
     sum = sum + value;
 });`
 
 
+**Sources:**
+
+[Iterating over jQuery and non-jQuery Objects] (https://learn.jquery.com/using-jquery-core/iterating/)
